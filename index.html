@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Политика конфиденциальности — ACL Audit — Drive Permissions</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;max-width:920px;margin:40px auto;padding:0 16px;line-height:1.6;color:#111}
+    h1,h2{line-height:1.25}
+    .muted{color:#6b7280;font-size:.95em}
+    code,kbd{background:#f6f8fa;padding:.05em .35em;border-radius:4px}
+    hr{border:0;border-top:1px solid #e5e7eb;margin:28px 0}
+    .lang-switch{margin:24px 0 8px;font-weight:600}
+  </style>
+</head>
+<body>
+  <h1>Политика конфиденциальности</h1>
+  <div class="muted">Продукт: ACL Audit — Drive Permissions • Обновлено: 2025-09-11</div>
+
+  <h2>1. Кратко</h2>
+  <p>Расширение Chrome «ACL Audit — Drive Permissions» использует доступ к Google API только для функций,
+  видимых в интерфейсе расширения. Данные не передаются третьим лицам и не хранятся на наших серверах.
+  Мы соблюдаем требования <em>Google API Services User Data Policy (Limited Use)</em>.</p>
+
+  <h2>2. Какие данные запрашиваются</h2>
+  <ul>
+    <li><strong>Google Drive (metadata.readonly)</strong> — чтение метаданных объектов и разрешений для инвентаризации.</li>
+    <li><strong>Google Sheets</strong> — запись результатов аудита в таблицу, указанную пользователем.</li>
+    <li><strong>Google Apps Script (read-only)</strong> — чтение проектов/развёртываний для аудита скриптов.</li>
+  </ul>
+
+  <h2>3. Как используются данные</h2>
+  <ul>
+    <li>Построение реестра прав доступа (инвентаризация, поиск аномалий «anyone»/внешние домены).</li>
+    <li>Формирование отчётов/сводок и запись их в Google Таблицу пользователя.</li>
+    <li>Анализ Apps Script на предмет потенциально опасных шаблонов.</li>
+  </ul>
+
+  <h2>4. Чего мы не делаем</h2>
+  <ul>
+    <li>Не передаём данные третьим лицам.</li>
+    <li>Не используем данные для рекламы или профилирования.</li>
+    <li>Не сохраняем содержимое файлов у себя; обработка идёт в пределах аккаунта пользователя Google.</li>
+  </ul>
+
+  <h2>5. Токены OAuth и безопасность</h2>
+  <p>Авторизационные токены обрабатываются стандартными средствами Chrome и передаются только на сервера Google API по HTTPS.
+  Пользователь может отозвать доступ в настройках Google-аккаунта или удалив расширение из браузера.</p>
+
+  <h2>6. Права пользователя</h2>
+  <p>Вы можете в любой момент удалить расширение, очистить данные в своей таблице,
+  а также отозвать доступы к приложению в <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">настройках Google-аккаунта</a>.</p>
+
+  <h2>7. Контакты</h2>
+  <p>По вопросам конфиденциальности: <a href="mailto:support@example.com">support@example.com</a>.</p>
+
+  <hr>
+  <div class="lang-switch">English version</div>
+
+  <h1>Privacy Policy</h1>
+  <div class="muted">Product: ACL Audit — Drive Permissions • Updated: 2025-09-11</div>
+
+  <h2>1. Summary</h2>
+  <p>The Chrome extension “ACL Audit — Drive Permissions” uses Google API access only for features
+  visible in the extension UI. We do not share data with third parties and do not store data on our servers.
+  We comply with the <em>Google API Services User Data Policy (Limited Use)</em>.</p>
+
+  <h2>2. Data we access</h2>
+  <ul>
+    <li><strong>Google Drive (metadata.readonly)</strong> — read file and permission metadata for inventory.</li>
+    <li><strong>Google Sheets</strong> — write audit results to a spreadsheet chosen by the user.</li>
+    <li><strong>Google Apps Script (read-only)</strong> — read projects/deployments for script audit.</li>
+  </ul>
+
+  <h2>3. How we use data</h2>
+  <ul>
+    <li>Build an access inventory and detect anomalies (anyone/external domains).</li>
+    <li>Create summaries/reports and write them to the user’s Google Spreadsheet.</li>
+    <li>Analyze Apps Script for potentially risky patterns.</li>
+  </ul>
+
+  <h2>4. What we do not do</h2>
+  <ul>
+    <li>We do not share data with third parties.</li>
+    <li>We do not use data for advertising or profiling.</li>
+    <li>We do not store file contents; processing happens within the user’s Google account.</li>
+  </ul>
+
+  <h2>5. OAuth tokens & security</h2>
+  <p>Authorization tokens are handled by Chrome and sent only to Google APIs via HTTPS.
+  Users can revoke access in their Google Account settings or by removing the extension.</p>
+
+  <h2>6. Your choices</h2>
+  <p>You may remove the extension at any time, clear data in your spreadsheet,
+  and revoke the app’s access at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account &gt; Security</a>.</p>
+
+  <h2>7. Contact</h2>
+  <p>For privacy inquiries: <a href="mailto:support@example.com">support@example.com</a>.</p>
+</body>
+</html>
